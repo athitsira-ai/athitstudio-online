@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ATHIT SIRA · เข้าสู่ระบบหลังบ้าน</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF1F6;--panel:rgba(255,255,255,.8);--ink:#141826;--mute:#6B7385;--line:rgba(20,30,60,.08);--brand:#3B5BFF}
+@media(prefers-color-scheme:dark){:root{--bg:#0B0E16;--panel:rgba(22,27,40,.8);--ink:#EDF0F7;--mute:#8B93A7;--line:rgba(255,255,255,.08)}}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{min-height:100svh;display:grid;place-items:center;padding:20px;font-family:Prompt,system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow:hidden}
+.bl{position:fixed;border-radius:50%;filter:blur(60px);opacity:.5;animation:fl 12s ease-in-out infinite alternate;pointer-events:none}
+.b1{width:420px;height:420px;background:#3B5BFF;left:-120px;top:-120px}.b2{width:360px;height:360px;background:#7C3AED;right:-100px;bottom:-100px;animation-delay:-6s}
+@keyframes fl{to{transform:translate(60px,40px) scale(1.1)}}
+.c{position:relative;width:min(420px,100%);padding:36px 30px 28px;border-radius:30px;background:var(--panel);border:1px solid var(--line);backdrop-filter:blur(22px);box-shadow:0 30px 80px rgba(20,30,60,.2);text-align:center;display:grid;gap:18px;animation:in .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(30px) scale(.96)}}
+.av{width:96px;height:96px;margin:0 auto;border-radius:50%;background:#DCE6FF;position:relative;box-shadow:0 12px 30px rgba(59,91,255,.3);animation:bob 3.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.av svg{width:100%;height:100%;border-radius:50%}
+.av b{position:absolute;right:-4px;bottom:-2px;width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:16px;border:3px solid #fff}
+h1{margin:0;font-size:22px}p{margin:0;color:var(--mute);font-size:14px;line-height:1.65}
+.go{display:flex;align-items:center;justify-content:center;gap:10px;height:54px;border-radius:18px;background:var(--brand);color:#fff;text-decoration:none;font-size:15.5px;font-weight:500;box-shadow:0 12px 26px rgba(59,91,255,.35);transition:transform .35s}
+.go:hover{transform:translateY(-2px)}.go.off{background:#9AA3B8;box-shadow:none;pointer-events:none}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;text-align:left}
+li{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:rgba(127,140,170,.1);font-size:13px}
+li i{font-style:normal;width:26px;height:26px;border-radius:9px;background:rgba(59,91,255,.14);display:grid;place-items:center;flex:none}
+.bk{color:var(--mute);font-size:13px;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="bl b1"></div><div class="bl b2"></div>
+<main class="c">
+ <div class="av"><svg viewBox="22 14 76 76"><ellipse cx="33" cy="58" rx="5" ry="7" fill="#EDBD97"/><ellipse cx="87" cy="58" rx="5" ry="7" fill="#EDBD97"/><path d="M12 132C14 106 33 95 60 95s46 11 48 37z" fill="#fff"/><ellipse cx="60" cy="55" rx="27" ry="30" fill="#F3CBA8"/><path d="M31 52c-3-22 11-35 29-35 19 0 32 11 29 35-3-9-9-14-16-15 1 3 0 6-2 7-3-5-9-8-17-8-7 0-13 3-17 8-3 2-5 5-6 8z" fill="#17181C"/><circle cx="47" cy="56.5" r="2.6" fill="#17181C"/><circle cx="73" cy="56.5" r="2.6" fill="#17181C"/><rect x="36.5" y="48.5" width="21" height="16" rx="6" fill="rgba(255,255,255,.22)" stroke="#202227" stroke-width="2.4"/><rect x="62.5" y="48.5" width="21" height="16" rx="6" fill="rgba(255,255,255,.22)" stroke="#202227" stroke-width="2.4"/><path d="M57.5 54q2.5-2 5 0" stroke="#202227" stroke-width="2.2" fill="none"/><path d="M51.5 70q8.5 9 17 0q-8.5 4-17 0z" fill="#8E3A2C"/></svg><b>🔒</b></div>
+ <div><h1>ระบบหลังบ้าน ATHIT SIRA</h1><p>สำหรับผู้ดูแลเท่านั้น — ดูข้อความลูกค้า คิวนัด และตอบกลับ</p></div>
+ <a class="go" id="go" href="#" rel="noopener">เข้าสู่ระบบหลังบ้าน →</a>
+ <ul>
+  <li><i>1</i>ยืนยันตัวตนด้วยบัญชี Google ของผู้ดูแล</li>
+  <li><i>2</i>ใส่รหัสผ่านหลังบ้าน (ใส่ผิด 5 ครั้ง ระบบล็อกอัตโนมัติ)</li>
+  <li><i>3</i>ออกจากระบบเองเมื่อไม่มีการใช้งาน 15 นาที</li>
+ </ul>
+ <p style="font-size:12px">ถ้าขึ้นว่า "ไม่สามารถเปิดไฟล์" ให้ออกจากบัญชี Google อื่นในเบราว์เซอร์ หรือเปิดในหน้าต่างที่ล็อกอินเฉพาะ athitsira.studio</p>
+ <a class="bk" href="/">← กลับหน้าเว็บไซต์</a>
+</main>
+<script>
+var ADMIN_URL='https://script.google.com/macros/s/AKfycbzd379XP_Bu9pSGAAZ6QJ_t96qHWxSddPm6Hr92l0mEWObppYprZWRyfgbVneZUrAxZ/exec?page=admin';/* ใส่หลังเปิดใช้งาน Apps Script แบบ "เฉพาะตัวฉัน" */
+var g=document.getElementById('go');
+if(ADMIN_URL){g.href=ADMIN_URL}else{g.classList.add('off');g.textContent='กำลังตั้งค่าระบบ…'}
+</script>
+</body>
+</html>
