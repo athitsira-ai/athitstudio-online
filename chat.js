@@ -106,7 +106,7 @@ function ask(){S.data.type='question';bot('ถามได้เลยครั�
 function afterFaq(){chips([['📅 จองคิวคุยงาน',book],['💬 ถามเพิ่ม',ask],['🏠 เมนูหลัก',home]])}
 
 function works(){bot('ผลงานแบ่งเป็นหมวดนี้ครับ แตะเพื่อเลื่อนไปดูได้เลย 👇');
- links([{href:'#featured',ic:'🏆',t:'featured/',s:'The Chevron Fund for Life Project'},{href:'#music',ic:'🎵',t:'music/',s:'มิวสิกวิดีโอ · 3 ผลงาน'},{href:'#content',ic:'📱',t:'content/',s:'คอนเทนต์แบรนด์ · 5 ผลงาน'},{href:'#online',ic:'🌐',t:'online/',s:'เว็บไซต์ & ดิจิทัล'},{href:'#latest',ic:'🆕',t:'latest/',s:'อัพเดทล่าสุด · 6 คลิป'}]);
+ links([{href:'#featured',ic:'🏆',t:'featured/',s:'The Chevron Fund for Life Project'},{href:'#music',ic:'🎵',t:'music/',s:'มิวสิกวิดีโอ · 3 ผลงาน'},{href:'/content/',ic:'📱',t:'content/',s:'คอนเทนต์แบรนด์ · 5 ผลงาน'},{href:'#online',ic:'🌐',t:'online/',s:'เว็บไซต์ & ดิจิทัล'},{href:'#latest',ic:'🆕',t:'latest/',s:'อัพเดทล่าสุด · 6 คลิป'}]);
  bot('ถ้าชอบสไตล์ไหน จองคิวคุยงานต่อได้เลยครับ');chips([['📅 จองคิวคุยงาน',book],['💼 สนใจใช้บริการ',interest],['🏠 เมนูหลัก',home]])}
 
 function leave(){S.data.type='message';S.mode='question';bot('พิมพ์ข้อความที่อยากฝากไว้ได้เลยครับ ทีมงานจะได้รับทางอีเมล 📧')}
